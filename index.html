@@ -110,7 +110,9 @@
   /* Personas */
   .personas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
   @media (max-width: 760px) { .personas { grid-template-columns: 1fr; } }
-  .persona { border-top: 2px solid var(--ink); padding-top: 18px; }
+  .persona { border-top: 2px solid var(--ink); padding-top: 18px; display: grid; grid-row: span 8; grid-template-rows: subgrid; row-gap: 0; align-content: start; }
+  @media (max-width: 760px) { .persona { display: block; } }
+  .persona header { align-self: start; }
   .persona h3 { font-size: 3.2rem; line-height: .95; font-weight: 700; letter-spacing: -0.01em; }
   .persona-sub { color: var(--muted); font-size: .92rem; margin: 6px 0 22px; }
   .facts { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px 14px; font-size: .95rem; line-height: 1.4; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
@@ -370,8 +372,8 @@
 
     <section class="section" id="mission-scope">
       <div class="rail">
-        <h3>Why the blade and spring stay</h3>
-        <p>The scope excludes blade and spring redesign. The patent record supports that choice.</p>
+        <h3>Why the blade, spring and markings stay</h3>
+        <p>The scope excludes blade and spring redesign, and digital readouts. The patent record supports the first choice.</p>
       </div>
       <div>
         <article class="theme"><header><h3>The spring is oversized by design</h3></header>
@@ -380,6 +382,8 @@
           <p class="theme-body">Stanley, Cooper and Milwaukee patents add a governor, brake or speed controller to the retraction system.<sup class="cite"><a href="#src-12">12</a>,<a href="#src-13">13</a>,<a href="#src-14">14</a></sup> Milwaukee's magnetic design goes as far as allowing a stronger spring, because the controller caps the speed.<sup class="cite"><a href="#src-14">14</a></sup> Controlling the return is the established route, and it is the one this redesign takes.</p></article>
         <article class="theme"><header><h3>A weaker spring trades one problem for another</h3></header>
           <p class="theme-body">The spring is strong so that the blade returns fully every time.<sup class="cite"><a href="#src-11">11</a></sup> Weakening it risks a tape that stalls before it closes. A brake lets the spring stay strong and removes the excess speed.</p></article>
+        <article class="theme"><header><h3>A digital readout fixes the fractions and adds four new problems</h3></header>
+          <p class="theme-body">Digital tapes remove the fraction reading that slows people down, but they depend on a battery, cost more, are hard to read in direct sunlight, and suffer from battery wear. A tape lives in a truck, garage or storage unit, and in a climate like Texas the repeated swings between extreme heat and cold degrade a battery over time. A tape that has sat through a hot summer or a cold snap can fail when it is needed. A mechanical tape has none of these failure modes, so the readout stays out of scope.</p></article>
       </div>
     </section>
 
@@ -527,21 +531,21 @@
       <article class="persona">
 <header><h3>Alex</h3><p class="persona-sub">Occasional DIY user. Composite of interviewees 1 and 2.</p></header>
 <dl class="facts"><dt>Age</dt><dd>28 to 40</dd><dt>Occupation</dt><dd>Young professional and homeowner</dd><dt>Uses a tape</dt><dd>2 to 4 times a month, for home projects</dd><dt>Current tape</dt><dd>Stanley Powerlock or Milwaukee 6 ft</dd></dl>
-<h4>Goals</h4><ul class="tickl"><li>Measure rooms for furniture and installations quickly and without getting hurt</li><li>Get a clean, accurate reading without doing math in their head</li><li>Keep the tape somewhere easy to find at home</li></ul>
-<h4>Pain points</h4><ul class="tickl"><li>Snap-back is too fast, so they brake it with a thumb and risk a cut</li><li>The glossy housing slips and spins during retraction</li><li>The housing is bulkier than it needs to be</li></ul>
+<div class="psec"><h4>Goals</h4><ul class="tickl"><li>Measure rooms for furniture and installations quickly and without getting hurt</li><li>Get a clean, accurate reading without doing math in their head</li><li>Keep the tape somewhere easy to find at home</li></ul></div>
+<div class="psec"><h4>Pain points</h4><ul class="tickl"><li>Snap-back is too fast, so they brake it with a thumb and risk a cut</li><li>The glossy housing slips and spins during retraction</li><li>The housing is bulkier than it needs to be</li></ul></div>
 <blockquote><p>It just closes too fast. I always have to hold it with my thumb or it snaps back.</p><footer>Interviewee 1</footer></blockquote>
-<h4>Ideal product</h4><p class="persona-text">A slim, soft-close tape with a matte grip and a natural one-handed lock.</p>
-<h4>Willingness to pay</h4><p class="pay"><span>$20 to $40</span> for meaningfully better ergonomics</p>
-<h4>Fit with the survey</h4><p class="persona-text">64.5% of respondents use a tape a few times a month or less (41.9% a few times a month, 22.6% rarely or never), which matches Alex&#x27;s usage.</p>
+<div class="psec"><h4>Ideal product</h4><p class="persona-text">A slim, soft-close tape with a matte grip and a natural one-handed lock.</p></div>
+<div class="psec"><h4>Willingness to pay</h4><p class="pay"><span>$20 to $40</span> for meaningfully better ergonomics</p></div>
+<div class="psec"><h4>Fit with the survey</h4><p class="persona-text">64.5% of respondents use a tape a few times a month or less (41.9% a few times a month, 22.6% rarely or never), which matches Alex&#x27;s usage.</p></div>
 </article><article class="persona">
 <header><h3>Jordan</h3><p class="persona-sub">Technical daily user. Composite of interviewees 3 and 4.</p></header>
 <dl class="facts"><dt>Age</dt><dd>22 to 35</dd><dt>Occupation</dt><dd>Engineer, technician or engineering student</dd><dt>Uses a tape</dt><dd>Daily to weekly, for professional and technical work</dd><dt>Current tape</dt><dd>Milwaukee or Craftsman</dd></dl>
-<h4>Goals</h4><ul class="tickl"><li>Take fast, reliable measurements that feed straight into design or planning work</li><li>Measure overhead, horizontally and in tight spaces with one hand</li><li>Record a measurement without stopping to type it into a phone</li></ul>
-<h4>Pain points</h4><ul class="tickl"><li>Snap-back is dangerous and has caused finger injuries</li><li>The blade droops and loses rigidity when measuring overhead</li><li>Fractions are hard to read quickly under pressure</li><li>Logging to phone notes breaks the workflow</li></ul>
+<div class="psec"><h4>Goals</h4><ul class="tickl"><li>Take fast, reliable measurements that feed straight into design or planning work</li><li>Measure overhead, horizontally and in tight spaces with one hand</li><li>Record a measurement without stopping to type it into a phone</li></ul></div>
+<div class="psec"><h4>Pain points</h4><ul class="tickl"><li>Snap-back is dangerous and has caused finger injuries</li><li>The blade droops and loses rigidity when measuring overhead</li><li>Fractions are hard to read quickly under pressure</li><li>Logging to phone notes breaks the workflow</li></ul></div>
 <blockquote><p>I need something that measures like a caliper. I can just read the number without doing math.</p><footer>Composite of interviewees 3 and 4, who both asked for a caliper-style digital display</footer></blockquote>
-<h4>Ideal product</h4><p class="persona-text">A tape with a digital display, a magnetic tip, a stiff blade and controlled retraction.</p>
-<h4>Willingness to pay</h4><p class="pay"><span>$40 to $80+</span> for a digital readout and advanced features</p>
-<h4>Fit with the survey</h4><p class="persona-text">35.5% of respondents use a tape several times a week or daily (22.6% and 12.9%), which matches Jordan&#x27;s usage.</p>
+<div class="psec"><h4>Ideal product</h4><p class="persona-text">A tape with a digital display, a magnetic tip, a stiff blade and controlled retraction.</p></div>
+<div class="psec"><h4>Willingness to pay</h4><p class="pay"><span>$40 to $80+</span> for a digital readout and advanced features</p></div>
+<div class="psec"><h4>Fit with the survey</h4><p class="persona-text">35.5% of respondents use a tape several times a week or daily (22.6% and 12.9%), which matches Jordan&#x27;s usage.</p></div>
 </article>
     </div>
   </section>
