@@ -164,8 +164,8 @@
   html { scroll-behavior: smooth; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   .topnav { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
-  .topnav .wrap { display: flex; flex-wrap: nowrap; gap: 6px 22px; padding-top: 12px; padding-bottom: 12px; font-family: var(--display); font-size: 1.05rem; font-weight: 500; overflow-x: auto; scrollbar-width: none; }
-  .topnav .wrap::-webkit-scrollbar { display: none; }
+  .topnav .wrap { display: flex; flex-wrap: wrap; gap: 4px 20px; padding-top: 10px; padding-bottom: 10px; font-family: var(--display); font-size: 1.05rem; font-weight: 500; }
+  @media (max-width: 760px) { .topnav { position: static; } .topnav .wrap { gap: 2px 16px; font-size: 1rem; } }
   .topnav a { white-space: nowrap; flex: none; }
   .topnav a { color: var(--ink); text-decoration: none; border-bottom: 3px solid transparent; padding-bottom: 2px; }
   .topnav a:hover { border-bottom-color: var(--blade); }
